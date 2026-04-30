@@ -1,0 +1,113 @@
+[
+  {
+    "id": "garten-modernisierung",
+    "title": "Garten Modernisierung",
+    "category": "Gartenbau",
+    "location": "Zürich",
+    "image": "https://images.unsplash.com/photo-1656646549633-80ad4bd2ab40?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "shortDescription": "Komplette Umgestaltung eines privaten Gartens.",
+    "description": "Dieses Projekt umfasste eine vollständige Modernisierung des Gartens inklusive neuer Bepflanzung, Rasenanlage und Beleuchtung.",
+    "services": [
+      "Rasenverlegung",
+      "Pflasterarbeiten",
+      "Beleuchtung",
+      "Bepflanzung"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1656646549607-8fda5837a4ca?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1656646549863-fdea73acf3df?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ]
+  },
+  {
+    "id": "holzterrasse-bau",
+    "title": "Holzterrasse Bau",
+    "category": "Bau & Montage",
+    "location": "Bern",
+    "image": "https://images.unsplash.com/photo-1625926144749-11eef44b0cdb?q=80&w=1226&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "shortDescription": "Bau einer hochwertigen Holzterrasse.",
+    "description": "Eine maßgeschneiderte Holzterrasse mit langlebigen Materialien und modernem Design.",
+    "services": [
+      "Holzmontage",
+      "Unterkonstruktion",
+      "Versiegelung"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1488441200229-6a4be8f4013d?q=80&w=1185&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1721605863754-3bfa6b759d23?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ]
+  },
+  {
+    "id": "pflasterweg-anlage",
+    "title": "Pflasterweg Anlage",
+    "category": "Gartenbau",
+    "location": "Basel",
+    "image": "https://cdn.pixabay.com/photo/2018/09/21/21/03/patch-3694008_1280.jpg",
+    "shortDescription": "Neuanlage eines dekorativen Pflasterwegs.",
+    "description": "Anlegen eines eleganten Pflasterwegs mit Natursteinen, inkl. Entwässerung und Randsteine.",
+    "services": [
+      "Pflasterarbeiten",
+      "Randsteine",
+      "Entwässerung"
+    ],
+    "gallery": [
+      "https://cdn.pixabay.com/photo/2017/06/24/18/10/away-2438367_1280.jpg",
+      "https://cdn.pixabay.com/photo/2014/10/23/21/18/cobblestones-500344_1280.jpg"
+    ]
+  },
+  {
+    "id": "gartenteich-anlage",
+    "title": "Gartenteich Anlage",
+    "category": "Wasser & Garten",
+    "location": "Zug",
+    "image": "https://images.unsplash.com/photo-1579078504701-75db18aba0ff?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "shortDescription": "Anlegen eines modernen Gartenteichs mit Wasserfall.",
+    "description": "Komplette Gartenteichgestaltung inklusive Filteranlage, Wasserfall und Bepflanzung am Ufer.",
+    "services": [
+      "Teichbau",
+      "Wasserfall Installation",
+      "Bepflanzung",
+      "Filtertechnik"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1554106157-c0a57c2fd545?q=80&w=1129&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1556010117-29c6a0a69e0f?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ]
+  },
+  {
+    "id": "beleuchtung-garten",
+    "title": "Gartenbeleuchtung Installation",
+    "category": "Beleuchtung",
+    "location": "Luzern",
+    "image": "https://images.unsplash.com/photo-1594353162824-a8b237f9adae?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "shortDescription": "Installation moderner Gartenbeleuchtung.",
+    "description": "Planung und Umsetzung einer stimmungsvollen Außenbeleuchtung inklusive LED-Strahler und Wegebeleuchtung.",
+    "services": [
+      "LED Installation",
+      "Wegebeleuchtung",
+      "Planung & Design"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1761158497624-db4f4c65940e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1658692051708-519fbdac7e8f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ]
+  },
+  {
+    "id": "terrassen-gartenbau",
+    "title": "Terrassenbau mit Naturstein",
+    "category": "Bau & Montage",
+    "location": "St. Gallen",
+    "image": "https://images.unsplash.com/photo-1486484290742-0ce4eb743a34?q=80&w=2103&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "shortDescription": "Terrassenbau mit hochwertigen Natursteinen.",
+    "description": "Errichtung einer großzügigen Terrasse mit Natursteinplatten, Sitzmauern und Beleuchtung.",
+    "services": [
+      "Terrassenbau",
+      "Natursteinverlegung",
+      "Sitzmauerbau",
+      "Beleuchtung"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1728675351483-4cba7a19e8a6?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1673141390222-2bd01b623bf3?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "baumfaellen": {
+    "title": "Baumfällung & Abtransport",
+    "description": "Ihre Sicherheit hat für uns höchste Priorität. Wir führen fachgerechte Baumfällungen jeder Größe durch – auch unter anspruchsvollen Bedingungen – mithilfe moderner Seilklettertechnik oder Hebebühnen.",
+    "features": [
+      "Gefahren- und Spezialfällungen",
+      "Seilklettertechnik (SKT)",
+      "Stubbenfräsen & Wurzelentfernung",
+      "Fachgerechte Entsorgung von Grünschnitt"
+    ],
+    "image": "https://plus.unsplash.com/premium_photo-1663133889210-1d52a1d7baec?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  "gartenpflege": {
+    "title": "Gartenpflege & Instandhaltung",
+    "description": "Ein gepflegter Garten benötigt kontinuierliche Aufmerksamkeit. Wir übernehmen die komplette Jahrespflege, damit Ihre Außenanlage dauerhaft gesund und repräsentativ bleibt.",
+    "features": [
+      "Rasenpflege, Mähen & Vertikutieren",
+      "Unkraut- und Wildkrautentfernung",
+      "Düngung & Bodenverbesserung",
+      "Saisonale Beet- und Pflanzarbeiten"
+    ],
+    "image": "https://plus.unsplash.com/premium_photo-1661751889999-762ee67f68fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  "heckenschneiden": {
+    "title": "Heckenschnitt & Formgehölze",
+    "description": "Wir bringen Ihre Hecken, Sträucher und Formgehölze in Bestform. Mit fachgerechtem Schnitt sorgen wir für gesunde, dichte und gepflegte Pflanzen.",
+    "features": [
+      "Verjüngungs- und Rückschnitt",
+      "Präziser Form- und Pflegeschnitt",
+      "Heckenpflege aller Art",
+      "Abtransport und Entsorgung des Schnittguts"
+    ],
+    "image": "https://images.unsplash.com/photo-1667140092555-b0ca51dc69d7?q=80&w=634&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  "holzterrassen": {
+    "title": "Holzterrassen & WPC-Systeme",
+    "description": "Verwandeln Sie Ihren Außenbereich in eine Wohlfühloase. Wir planen und realisieren hochwertige Terrassen aus langlebigem Echtholz oder pflegeleichtem WPC.",
+    "features": [
+      "Hartholz-Terrassen (z. B. Bangkirai)",
+      "Moderne WPC-Terrassensysteme",
+      "Stabile & langlebige Unterkonstruktionen",
+      "Sanierung und Modernisierung bestehender Terrassen"
+    ],
+    "image": "https://cdn.pixabay.com/photo/2015/08/27/02/56/background-909386_1280.jpg"
+  },
+
+  "pflastersteine": {
+    "title": "Pflasterarbeiten & Wegebau",
+    "description": "Ob Hofeinfahrt, Terrasse oder Gartenweg – wir verlegen Pflaster- und Natursteine präzise, stabil und optisch harmonisch.",
+    "features": [
+      "Hofeinfahrten & Stellplätze",
+      "Gartenwege & Terrassenflächen",
+      "Naturstein- und Betonpflaster",
+      "Randsteine, Einfassungen & Stufenbau"
+    ],
+    "image": "https://cdn.pixabay.com/photo/2015/06/07/22/33/paving-stones-800951_1280.jpg"
+  },
+
+  "zaunbau": {
+    "title": "Zaunbau & Sichtschutz",
+    "description": "Mehr Sicherheit und Privatsphäre für Ihr Grundstück. Wir montieren hochwertige Zaun- und Sichtschutzsysteme, abgestimmt auf Haus und Garten.",
+    "features": [
+      "Doppelstabmattenzäune",
+      "Holzzäune & Sichtschutzelemente",
+      "Gabionen & Steinkörbe",
+      "Tore, Türen & Zugangssysteme"
+    ],
+    "image": "https://cdn.pixabay.com/photo/2014/08/09/19/53/garden-fence-414369_1280.jpg"
+  }
+}
